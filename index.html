@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Chess4Kids — learn and play chess</title>
+  <meta name="claude:search" content="A colourful web chess game with a cartoon Kids Corner and a darker Teen Academy. Children meet animated chess pieces, catch stars, set up the board and learn special moves with an owl tutor; teens work through lessons, puzzles and famous traps with a robot coach. Both can play against the computer or a friend on one screen.">
+
+  <meta name="description" content="A fun web chess game: cartoon lessons for young kids, training, puzzles and traps for teens, and play vs computer or a friend.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%99%9E%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/baloo-2@5/600.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/baloo-2@5/800.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5/500.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5/700.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-section="home">
+  <header class="topbar">
+    <button id="backBtn" class="icon-btn" title="Back" aria-label="Back">←</button>
+    <a href="#/" class="logo"><span class="logo-icon">♞</span> Chess<b>4</b>Kids</a>
+    <span id="crumb" class="crumb"></span>
+    <span class="spacer"></span>
+    <button id="soundBtn" class="icon-btn" title="Sound" aria-label="Toggle sound">🔊</button>
+  </header>
+  <main id="app"></main>
+  <footer class="foot">Chess4Kids · made for curious minds · progress is saved in this browser</footer>
+
+  <script src="js/chess.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/pieces.js"></script>
+  <script src="js/board.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/play.js"></script>
+  <script src="js/exercises.js"></script>
+  <script src="js/kids.js"></script>
+  <script src="js/teens-data.js"></script>
+  <script src="js/teens.js"></script>
+  <script>App.init();</script>
+</body>
+</html>
